@@ -1,0 +1,173 @@
+.salons {
+  padding: 2rem 0;
+}
+
+.salons h2 {
+  text-align: center;
+  margin-bottom: 3rem;
+  color: #2c3e50;
+}
+
+.salons-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+  gap: 2rem;
+}
+
+.salon-card {
+  background: white;
+  border-radius: 15px;
+  padding: 2rem;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.salon-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.salon-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #ecf0f1;
+}
+
+.salon-header h3 {
+  color: #e74c3c;
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.salon-rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #f8f9fa;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  color: #f39c12;
+}
+
+.star-icon {
+  color: #f39c12;
+}
+
+.salon-info {
+  margin-bottom: 2rem;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 1rem;
+  padding: 0.5rem 0;
+}
+
+.info-icon {
+  color: #3498db;
+  min-width: 20px;
+  font-size: 1.2rem;
+}
+
+.salon-services {
+  margin-bottom: 2rem;
+}
+
+.salon-services h4 {
+  color: #2c3e50;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.salon-services ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.5rem;
+}
+
+.salon-services li {
+  background: #f8f9fa;
+  padding: 8px 12px;
+  border-radius: 20px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #34495e;
+  border: 1px solid #e1e8ed;
+}
+
+.salon-hours {
+  border-top: 2px solid #ecf0f1;
+  padding-top: 1.5rem;
+}
+
+.salon-hours h4 {
+  color: #2c3e50;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.hours-grid {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.day {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border: 1px solid #e1e8ed;
+}
+
+.day-name {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.day-hours {
+  color: #7f8c8d;
+  font-weight: 500;
+}
+
+.loading {
+  text-align: center;
+  padding: 3rem;
+  font-size: 1.2rem;
+  color: #7f8c8d;
+}
+
+@media (max-width: 768px) {
+  .salons-container {
+    grid-template-columns: 1fr;
+  }
+  
+  .salon-card {
+    padding: 1.5rem;
+  }
+  
+  .salon-header {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+  
+  .salon-services ul {
+    grid-template-columns: 1fr;
+  }
+  
+  .day {
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: center;
+  }
+}
